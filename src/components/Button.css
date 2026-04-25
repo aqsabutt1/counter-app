@@ -1,0 +1,36 @@
+.btn-group{
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn{
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border: 1rem;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.2 ease-in-out;
+}
+
+.btn.decrement{
+  background-color: red;
+  font-size: 2rem;
+}
+
+.btn.reset{
+  background-color: yellow;
+  font-size: 1rem;
+  color: black;
+  font-weight: bold;
+}
+
+.btn.increment{
+  background-color: green;
+  font-size: 2rem;
+}
+
+.btn:hover{
+  transform: scale(1.05);
+  opacity: 0.9;
+}
